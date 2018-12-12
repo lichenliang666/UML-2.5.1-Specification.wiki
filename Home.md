@@ -6,6 +6,8 @@ Welcome to the UML-2.5-Guide wiki!
 3. Hexo 初始化 `hexo init` ([参考](https://hexo.io/zh-cn/docs/commands))；
 4. 进行基本的 Hexo 配置（[参考](https://hexo.io/zh-cn/docs/configuration)）；
 5. Hexo 部署配置（[参考](https://hexo.io/zh-cn/docs/deployment)）；
+6. 创建测试页面；
+7. 在语雀创建个草稿集（UML-2.5-Guide 草稿集）；
 
 
 
