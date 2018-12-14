@@ -2,7 +2,8 @@ Welcome to the UML-2.5-Guide wiki!
 
 # 2018-12-14
 1. 安装 NexT 6.0.6 Released 主题；
-2. `hexo new "11.6.1 Components"`。
+2. `hexo new "11.6.1 Components"`；
+3. 研究怎么增加个固定发布的文件，用来保留主page服务的cname文件。
 
 # 2018-12-12
 1. 在 github 上创建 UML-2.5-Guide 开源项目；
